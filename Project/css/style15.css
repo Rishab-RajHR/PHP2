@@ -1,0 +1,19 @@
+/* p {
+   border-style: solid;
+}
+.abc {
+   border-width: 6px;
+} */
+
+/* p {
+   border-style: solid;
+}
+.abc {
+   border-color: red;
+} */
+
+.abc {
+    border-style: solid;
+    border-color: red;
+    border-width: 6px;
+}

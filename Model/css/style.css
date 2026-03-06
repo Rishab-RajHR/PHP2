@@ -1,0 +1,6 @@
+p {
+   border: solid 1px black;
+}
+.a, .b {
+   padding: 10px;
+}
